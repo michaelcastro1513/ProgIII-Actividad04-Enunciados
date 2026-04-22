@@ -13,14 +13,3 @@ Progenitor de Patricia: "?- progenitor(X, patricia)."
 Tiene Isabel descendencia?: "?- progenitor(isabel, _)."
 Abuelo de Isabel: "?- abuelo_de(X, isabel)."
 Tíos de Patricia: "?- tia(X, patricia); (hermanos(X, P), progenitor(P, patricia))."
-
-arboles SLD
-
-A)
-1 Meta inicial: "?- es_madre(clara)"
-2 Sustitución por regla: "mujer(clara), progenitor(clara, _)"
-3 Verificación de Hecho 1: "mujer(clara)` = **Éxito"
-4 Verificación de Hecho 2: "progenitor(clara, jose)" = "exito"
-5 Resultado: "True"
-
-B)

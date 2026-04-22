@@ -1,0 +1,26 @@
+1 "Quiénes son los hijos de Jaime?"
+Consulta: "?- progenitor(jaime, X)." = false
+2 "Quién es el progenitor de Jaime?"
+Consulta: "?- progenitor(X, jaime)." = "X = patricia"
+3 "Quién es el hijo de Clara que es progenitor de Patricia?"
+Consulta: "?- progenitor(clara, X), progenitor(X, patricia)." = "X = jose"
+4 "Quién es el bisnieto de Tomás?"
+Consulta: "?- progenitor(tomas, X), progenitor(X, Y), progenitor(Y, Z)." = "Z = jaime"
+
+ejersicio 2
+
+Progenitor de Patricia: "?- progenitor(X, patricia)."
+Tiene Isabel descendencia?: "?- progenitor(isabel, _)."
+Abuelo de Isabel: "?- abuelo_de(X, isabel)."
+Tíos de Patricia: "?- tia(X, patricia); (hermanos(X, P), progenitor(P, patricia))."
+
+arboles SLD
+
+A)
+1 Meta inicial: "?- es_madre(clara)"
+2 Sustitución por regla: "mujer(clara), progenitor(clara, _)"
+3 Verificación de Hecho 1: "mujer(clara)` = **Éxito"
+4 Verificación de Hecho 2: "progenitor(clara, jose)" = "exito"
+5 Resultado: "True"
+
+B)
